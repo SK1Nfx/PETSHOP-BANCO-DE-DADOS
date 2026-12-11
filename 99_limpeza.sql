@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS atendimento_servico;
+DROP TABLE IF EXISTS atendimento;
+DROP TABLE IF EXISTS pet;
+DROP TABLE IF EXISTS servico;
+DROP TABLE IF EXISTS funcionario;
+DROP TABLE IF EXISTS cliente;
